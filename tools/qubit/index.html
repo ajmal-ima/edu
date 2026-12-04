@@ -2,7 +2,7 @@
 <html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://ajmalscience.goatcounter.com; connect-src 'self' https://ajmalscience.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>A qubit you can turn · edu.ajmal.science</title>
   <meta name="description" content="Apply quantum gates to one qubit, watch it move on the Bloch sphere, then measure it a hundred times." />
@@ -49,6 +49,8 @@
   </script>
   <script src="/js/kit.js" defer></script>
   <script src="/tools/qubit/tool.js" defer></script>
+  <script defer src="/gc.js"></script>
+  <script defer data-goatcounter="https://ajmalscience.goatcounter.com/count" src="/count.js"></script>
 </head>
 <body>
   <svg class="defs" aria-hidden="true" focusable="false">
