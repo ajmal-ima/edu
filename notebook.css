@@ -185,7 +185,9 @@ a.card:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink)
   background: color-mix(in srgb, var(--paper) 88%, var(--hl) 6%);
   overflow: hidden;
 }
-.stage canvas, .stage svg { display: block; width: 100%; height: auto; touch-action: none; }
+/* let the page scroll when a finger lands on a figure; only the pendulum takes drags, and only sideways ones */
+.stage canvas, .stage svg { display: block; width: 100%; height: auto; touch-action: manipulation; }
+#swing { touch-action: pan-y; }
 .readout { font-family: var(--hand); font-size: 1.3rem; color: var(--soft); line-height: 1.35; white-space: pre-wrap; }
 .try { margin-top: .8rem; padding-left: 1.5rem; }
 .try li { margin-bottom: .45rem; }
