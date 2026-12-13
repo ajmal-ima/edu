@@ -25,17 +25,22 @@
   <link rel="stylesheet" href="/notebook.css?v=20261204" />
   <style>:root { --hl: var(--c-yellow); --hl-ink: var(--c-ochre); }</style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LearningResource",
-    "name": "A pendulum, timed",
-    "description": "Drag the bob and let go. Compare the measured period with 2π√(L/g), on Earth, the Moon or Jupiter.",
-    "learningResourceType": "simulation",
-    "isAccessibleForFree": true,
-    "educationalLevel": "class 9 and up",
-    "url": "https://edu.ajmal.science/tools/pendulum/",
-    "author": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://edu.ajmal.science/#website",
+      "url": "https://edu.ajmal.science/",
+      "name": "edu.ajmal.science",
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://ajmal.science/#person"
+      }
+    },
+    {
       "@type": "Person",
+      "@id": "https://ajmal.science/#person",
       "name": "Ajmal Ibn Mohammed Althaf",
       "url": "https://ajmal.science/",
       "sameAs": [
@@ -44,8 +49,29 @@
         "https://www.instagram.com/ajmalqx/"
       ]
     },
-    "inLanguage": "en-IN"
-  }
+    {
+      "@context": "https://schema.org",
+      "@type": "LearningResource",
+      "name": "A pendulum, timed",
+      "description": "Drag the bob and let go. Compare the measured period with 2π√(L/g), on Earth, the Moon or Jupiter.",
+      "learningResourceType": "simulation",
+      "isAccessibleForFree": true,
+      "educationalLevel": "class 9 and up",
+      "url": "https://edu.ajmal.science/tools/pendulum/",
+      "author": {
+        "@id": "https://ajmal.science/#person"
+      },
+      "inLanguage": "en-IN",
+      "@id": "https://edu.ajmal.science/#webpage",
+      "isPartOf": {
+        "@id": "https://edu.ajmal.science/#website"
+      },
+      "about": {
+        "@id": "https://ajmal.science/#person"
+      }
+    }
+  ]
+}
   </script>
   <script src="/js/kit.js" defer></script>
   <script src="/tools/pendulum/tool.js" defer></script>
